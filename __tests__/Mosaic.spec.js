@@ -1,9 +1,9 @@
 import React from 'react';
-import Enzyme, { shallow } from 'enzyme';
+import { configure, shallow } from 'enzyme';
 import Adapter from 'enzyme-adapter-react-16';
 import Mosaic from '../src/Mosaic';
 
-Enzyme.configure({ adapter: new Adapter() });
+configure({ adapter: new Adapter() });
 
 // 10x10 spacer.gif
 const image =
